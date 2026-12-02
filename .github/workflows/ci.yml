@@ -1,4 +1,4 @@
-name: ci
+name: Vérification du cas — test Python cassé
 
 on:
   push:
