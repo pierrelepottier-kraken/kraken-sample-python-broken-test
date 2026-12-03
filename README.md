@@ -12,6 +12,8 @@ python3 -m venv .venv
 .venv/bin/pytest -q    # 1 failed, 4 passed
 ```
 
+Le contrôle requis `kraken / lint-test` signale un échec dans `test_transform_computes_fill_rate`. Le rapport JUnit permet de retrouver la valeur obtenue.
+
 ## Limites
 
 Ce dépôt n'a pas de `Dockerfile` : il ne passe pas tel quel le workflow du Lab 3b. Il sert à la détection des types, aux tests du projet et à la soutenance.
